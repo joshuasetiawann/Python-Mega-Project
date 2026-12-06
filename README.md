@@ -1,6 +1,15 @@
-# Python Mega Project
+<div align="center">
+
+# 🐍 Python Mega Project
 
 **A collection of small Python programs for practicing one idea at a time.**
+
+![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat&logo=python&logoColor=white)
+![Interface CLI](https://img.shields.io/badge/Interface-CLI-4B5563?style=flat)
+
+</div>
+
+---
 
 Explore algorithms, number problems, text processing, and simple network utilities through standalone command-line scripts. There is no single application launcher: pick a program, read it, and run it from the terminal.
 
